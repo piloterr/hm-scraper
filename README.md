@@ -220,7 +220,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `colors[].price` | number |  |
 | `colors[].article_code` | string |  |
 | `colors[].price_display` | string |  |
-| `colors[].compare_at_price` | object |  |
+| `colors[].compare_at_price` | null |  |
 | `locale` | string |  |
 | `category` | string |  |
 | `currency` | string |  |
@@ -373,7 +373,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].article_code` | string |  |
 | `results[].price_display` | string |  |
 | `results[].is_out_of_stock` | boolean |  |
-| `results[].compare_at_price` | object |  |
+| `results[].compare_at_price` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
